@@ -19,15 +19,15 @@ import sqlite3, time, datetime, random, string
 # ╔══════════════════════════════════════╗
 # ║           ⚙️  CONFIG                ║
 # ╚══════════════════════════════════════╝
-BOT_TOKEN     = "YOUR_BOT_TOKEN"        # from @BotFather
-OWNER_ID      = 123456789               # your numeric Telegram ID (int)
-LOG_CHANNEL   = -1001234567890          # log/report channel id (bot must be admin)
-PROOF_CHANNEL = -1009876543210          # proof channel id      (bot must be admin)
+BOT_TOKEN     = "7244848756:AAG7BwUgKrDisY3SN435qI2TLyI1LXLz4RI"        # from @BotFather
+OWNER_ID      = 6066102279               # your numeric Telegram ID (int)
+LOG_CHANNEL   = -1002368843413          # log/report channel id (bot must be admin)
+PROOF_CHANNEL = -1002368843413         # proof channel id      (bot must be admin)
 
 # Channels users MUST join before earning points / withdrawing (no @)
 FORCE_SUB_CHANNELS = [
-    "YourChannel1",
-    "YourChannel2",
+    "SharkToonsIndia",
+    "SharkToonsIndia",
 ]
 # ══════════════════════════════════════
 
